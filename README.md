@@ -65,7 +65,7 @@ A page or product that contains embedded code, such as a script, an iframe or a 
 - "Write that post and save it as a draft."
 - "Rewrite the descriptions of my five most recently changed products and show me before and after."
 
-## Privacy Policy
+## Privacy
 
 The full policy is at https://openwpagent.com/privacy.
 
