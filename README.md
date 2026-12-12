@@ -1,6 +1,6 @@
 # OpenWPAgent for Claude
 
-![OpenWPAgent](assets/icon.png)
+![OpenWPAgent](.claude-plugin/icon.png)
 
 OpenWPAgent connects Claude to a WordPress or WooCommerce site. Claude does the thinking and the writing. OpenWPAgent checks who you are and what your plan includes, then passes each action to your own site.
 
