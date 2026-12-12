@@ -2,8 +2,7 @@
   "name": "openwpagent",
   "description": "The OpenWPAgent plugin for Claude: WordPress and WooCommerce audits, drafts, and SEO and product copy fixes.",
   "owner": {
-    "name": "OpenWPAgent",
-    "email": "support@openwpagent.com"
+    "name": "OpenWPAgent"
   },
   "plugins": [
     {

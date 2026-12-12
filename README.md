@@ -17,18 +17,11 @@ You can use it two ways. Anyone can ask Claude to audit a public WordPress site,
 | `content-brief` | Plans one post: reader, search phrases, outline, links to your existing posts and products. Changes nothing. |
 | `blog-post` | Writes a post and saves it as a draft. Publishes only if you ask. |
 | `product-optimizer` | Rewrites product names, descriptions and SEO fields, and saves the ones you approve. |
-| `getting-started` | Walks you through installing the WordPress plugin, pairing your site and signing in. |
+| `getting-started` | Walks you through adding the WordPress plugin, pairing your site and signing in. |
 
-## Install
+## Add it to Claude
 
-In Claude Code:
-
-```
-/plugin marketplace add metspa/openwpagent-claude-plugin
-/plugin install openwpagent@openwpagent
-```
-
-In the Claude apps, add the connector on its own: open Customize, then Connectors, choose Add custom connector, and enter `https://app.openwpagent.com/api/mcp`. Full steps are at https://openwpagent.com/docs/claude-connector.
+Find OpenWPAgent in the Claude plugin directory and add it from there. The connector is also listed by itself in the Claude connector directory, if you want the tools without the skills. Full steps are at https://openwpagent.com/docs/claude-connector.
 
 ## What you need
 
@@ -37,7 +30,7 @@ The three audit tools need nothing. They read pages that are already public.
 Everything else needs:
 
 1. An OpenWPAgent account on a paid plan. Site tools are not part of the Free plan. Prices are at https://openwpagent.com/pricing.
-2. The OpenWPAgent WordPress plugin, version 1.6.0 or later, installed on your site.
+2. The OpenWPAgent WordPress plugin, version 1.6.0 or later, active on your site.
 3. Your site paired with your account. In WordPress, open the OpenWPAgent settings and choose Connect to Dashboard.
 4. A sign-in from Claude. Claude opens the OpenWPAgent sign-in page the first time a tool needs your account. You choose one organization and what the connection may do.
 
@@ -101,4 +94,4 @@ Email support@openwpagent.com. We aim to reply within one business day.
 
 ## License
 
-GPL-2.0-or-later. See [LICENSE](LICENSE).
+GPL-2.0-or-later.

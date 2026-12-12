@@ -1,6 +1,6 @@
 ---
 name: getting-started
-description: "Set up OpenWPAgent for use in Claude: install the WordPress plugin, pair the site, and sign in. Use when the user is new to OpenWPAgent, when a tool says no site is paired or the plugin needs an update, or when the user asks how to connect their WordPress site."
+description: "Set up OpenWPAgent for use in Claude: add the WordPress plugin, pair the site, and sign in. Use when the user is new to OpenWPAgent, when a tool says no site is paired or the plugin needs an update, or when the user asks how to connect their WordPress site."
 ---
 
 # Getting started
@@ -19,8 +19,8 @@ Walk the user through setup one step at a time. The user does each step themselv
 
 ## Setup
 
-1. Account. The user needs an OpenWPAgent account at https://app.openwpagent.com. Reading and changing content on their site through Claude needs a paid plan. The tools say so if the plan does not include it. State this once and do not press it.
-2. Install the plugin. The user downloads the OpenWPAgent plugin from https://app.openwpagent.com/account/plugins, then in WordPress goes to Plugins, Add New, Upload Plugin, chooses the ZIP, and activates it. The site tools need plugin version 1.6.0 or later.
+1. Account. The user needs an OpenWPAgent account. Reading and changing content on their site through Claude needs a paid plan. The tools say so if the plan does not include it. State this once and do not press it.
+2. WordPress plugin. The OpenWPAgent WordPress plugin must be active on the site, at version 1.6.0 or later. The user gets it from the Plugins page of their OpenWPAgent account and adds it in WordPress like any other plugin.
 3. Pair the site. In WordPress, the user opens the OpenWPAgent settings page and chooses "Connect to Dashboard". They approve the pairing on the OpenWPAgent page that opens, signed in to the account from step 1.
 4. Sign in from Claude. The first time a tool needs the account, Claude opens the OpenWPAgent sign-in page. The user signs in, chooses one organization, and chooses Allow. To change content they must allow changes as well as reading.
 5. Check. Call `list_sites`. The site should be listed as connected. Then call `get_site_info` to confirm the site answers.
@@ -35,5 +35,5 @@ Walk the user through setup one step at a time. The user does each step themselv
 ## Rules
 
 - Never ask for a WordPress password, an application password, an API key or payment details, and do not accept them if offered. The user enters their OpenWPAgent password only on the OpenWPAgent sign-in page.
-- Do not tell the user which plan to buy. If they ask about plans, point them to https://openwpagent.com/pricing.
+- Do not tell the user which plan to buy. If they ask about plans, point them to the pricing page on the OpenWPAgent website.
 - The user's instructions take priority over this skill.
