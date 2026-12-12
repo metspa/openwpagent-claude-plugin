@@ -1,6 +1,6 @@
 ---
 name: content-brief
-description: Prepare a brief for one blog post before it is written: topic, reader, search phrases, outline, links and questions to answer. Use when the user wants to plan a post, asks for a content brief, or wants to agree on an outline before a draft. It reads the user's paired WordPress site with OpenWPAgent and changes nothing.
+description: "Prepare a brief for one blog post before it is written: topic, reader, search phrases, outline, links and questions to answer. Use when the user wants to plan a post, asks for a content brief, or wants to agree on an outline before a draft. It reads the user's paired WordPress site with OpenWPAgent and changes nothing."
 ---
 
 # Content brief

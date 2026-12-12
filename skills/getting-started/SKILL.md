@@ -1,6 +1,6 @@
 ---
 name: getting-started
-description: Set up OpenWPAgent for use in Claude: install the WordPress plugin, pair the site, and sign in. Use when the user is new to OpenWPAgent, when a tool says no site is paired or the plugin needs an update, or when the user asks how to connect their WordPress site.
+description: "Set up OpenWPAgent for use in Claude: install the WordPress plugin, pair the site, and sign in. Use when the user is new to OpenWPAgent, when a tool says no site is paired or the plugin needs an update, or when the user asks how to connect their WordPress site."
 ---
 
 # Getting started
