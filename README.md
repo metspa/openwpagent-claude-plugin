@@ -8,7 +8,7 @@ You can use it two ways. Anyone can ask Claude to audit a public WordPress site,
 
 ## What is in this plugin
 
-- A reference to the OpenWPAgent connector at `https://app.openwpagent.com/api/mcp`.
+- A reference to the OpenWPAgent connector.
 - Five skills that tell Claude how to use it.
 
 | Skill | What it does |
@@ -17,24 +17,15 @@ You can use it two ways. Anyone can ask Claude to audit a public WordPress site,
 | `content-brief` | Plans one post: reader, search phrases, outline, links to your existing posts and products. Changes nothing. |
 | `blog-post` | Writes a post and saves it as a draft. Publishes only if you ask. |
 | `product-optimizer` | Rewrites product names, descriptions and SEO fields, and saves the ones you approve. |
-| `getting-started` | Walks you through adding the WordPress plugin, pairing your site and signing in. |
-
-## Add it to Claude
-
-Find OpenWPAgent in the Claude plugin directory and add it from there. The connector is also listed by itself in the Claude connector directory, if you want the tools without the skills. Full steps are at https://openwpagent.com/docs/claude-connector.
+| `getting-started` | Helps you pair your WordPress site and sign in. |
 
 ## What you need
 
 The three audit tools need nothing. They read pages that are already public.
 
-Everything else needs:
+Everything else needs an OpenWPAgent account on a paid plan, because site tools are not part of the Free plan. Prices are at https://openwpagent.com/pricing. Your site also needs the OpenWPAgent WordPress plugin, version 1.6.0 or later, paired with your account. The first time a tool needs your account, Claude opens the OpenWPAgent sign-in page, where you choose one organization and what the connection may do.
 
-1. An OpenWPAgent account on a paid plan. Site tools are not part of the Free plan. Prices are at https://openwpagent.com/pricing.
-2. The OpenWPAgent WordPress plugin, version 1.6.0 or later, active on your site.
-3. Your site paired with your account. In WordPress, open the OpenWPAgent settings and choose Connect to Dashboard.
-4. A sign-in from Claude. Claude opens the OpenWPAgent sign-in page the first time a tool needs your account. You choose one organization and what the connection may do.
-
-Ask Claude to "help me get started with OpenWPAgent" and the `getting-started` skill takes you through it.
+Ask Claude to "help me get started with OpenWPAgent" and the `getting-started` skill takes you through it. The full guide is at https://openwpagent.com/docs/claude-connector.
 
 ## Tools
 
@@ -91,7 +82,3 @@ Sub-processors are listed at https://openwpagent.com/sub-processors. Privacy que
 ## Support
 
 Email support@openwpagent.com. We aim to reply within one business day.
-
-## License
-
-GPL-2.0-or-later.
