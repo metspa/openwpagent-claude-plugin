@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "openwpagent": {
+    "owpa": {
       "type": "http",
       "url": "https://app.openwpagent.com/api/mcp"
     }

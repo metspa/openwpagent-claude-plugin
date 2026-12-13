@@ -27,7 +27,7 @@ All read-only:
 ## The brief
 
 ```
-POST TYPE: [New | Update of an existing post: address]
+POST KIND: [New | Update of an existing post: address]
 WORKING TITLE:
 MAIN SEARCH PHRASE:
 RELATED PHRASES (2-3):

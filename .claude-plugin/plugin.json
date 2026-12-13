@@ -1,7 +1,7 @@
 {
   "name": "openwpagent",
   "displayName": "OpenWPAgent",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "Audit any WordPress or WooCommerce site, then draft blog posts and fix SEO titles, meta descriptions and product copy on your own site, with your approval on every change.",
   "icon": "./.claude-plugin/icon.png",
   "author": {

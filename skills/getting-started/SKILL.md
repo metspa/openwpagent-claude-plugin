@@ -29,7 +29,7 @@ Walk the user through setup one step at a time. The user does each step themselv
 
 - No sites listed: pairing did not finish, or the user chose a different organization when signing in. Ask which organization they paired the site with.
 - The site is listed but needs a plugin update: the user updates the plugin in WordPress. The list can take up to a day to show the new version, but the tools work straight after the update, so try `get_site_info`.
-- The site cannot be reached: it must be public and served over HTTPS. A firewall, a maintenance mode, a password on the whole site, or a security plugin that closes the REST API will block it.
+- The site cannot be reached: it must be public and served over a secure connection. A firewall, a maintenance mode, a password on the whole site, or a security plugin that closes the REST API will block it.
 - Signed in with read access only: the user approves the connection again and allows changes.
 
 ## Rules
