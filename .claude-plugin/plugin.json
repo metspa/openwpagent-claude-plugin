@@ -1,16 +1,14 @@
 {
   "name": "openwpagent",
   "displayName": "OpenWPAgent",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Audit any WordPress or WooCommerce site, then draft blog posts and fix SEO titles, meta descriptions and product copy on your own site, with your approval on every change.",
   "icon": "./.claude-plugin/icon.png",
   "author": {
-    "name": "OpenWPAgent",
-    "url": "https://openwpagent.com"
+    "name": "OpenWPAgent"
   },
   "documentationUrl": "https://openwpagent.com/docs/claude-connector",
   "supportUrl": "https://openwpagent.com/contact",
-  "termsOfServiceUrl": "https://openwpagent.com/terms",
   "privacyPolicyUrl": "https://openwpagent.com/privacy",
   "repository": "https://github.com/metspa/openwpagent-claude-plugin",
   "license": "GPL-2.0-or-later",

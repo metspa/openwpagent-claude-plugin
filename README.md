@@ -67,7 +67,7 @@ A page or product that contains embedded code, such as a script, an iframe or a 
 
 The full policy is on the OpenWPAgent website.
 
-This plugin contains no code that runs on your computer. It holds text instructions for Claude and the address of the OpenWPAgent connector. It collects nothing itself.
+This plugin contains no code that runs on your computer. It holds text instructions for Claude and a reference to the OpenWPAgent connector. It collects nothing itself.
 
 When Claude calls a tool, the connector receives that tool's inputs: a site address for an audit, or the content of a draft or an edit for your own site. For signed-in tools it also receives proof that you signed in. It does not receive the rest of your conversation, your Claude account details, or your files.
 
