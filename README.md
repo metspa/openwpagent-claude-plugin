@@ -1,7 +1,5 @@
 # OpenWPAgent for Claude
 
-![OpenWPAgent](.claude-plugin/icon.png)
-
 OpenWPAgent connects Claude to a WordPress or WooCommerce site. Claude does the thinking and the writing. OpenWPAgent checks who you are and what your plan includes, then passes each action to your own site.
 
 You can use it two ways. Anyone can ask Claude to audit a public WordPress site, with no account. With an OpenWPAgent account and a paired site, Claude can also read your posts and products, save drafts, and update SEO and product copy after you approve each change.
@@ -23,9 +21,9 @@ You can use it two ways. Anyone can ask Claude to audit a public WordPress site,
 
 The three audit tools need nothing. They read pages that are already public.
 
-Everything else needs an OpenWPAgent account on a paid plan, because site tools are not part of the Free plan. Prices are at https://openwpagent.com/pricing. Your site also needs the OpenWPAgent WordPress plugin, version 1.6.0 or later, paired with your account. The first time a tool needs your account, Claude opens the OpenWPAgent sign-in page, where you choose one organization and what the connection may do.
+Everything else needs an OpenWPAgent account on a paid plan, because site tools are not part of the Free plan. Prices are on the OpenWPAgent website. Your site also needs the OpenWPAgent WordPress plugin, version 1.6.0 or later, paired with your account. The first time a tool needs your account, Claude opens the OpenWPAgent sign-in page, where you choose one organization and what the connection may do.
 
-Ask Claude to "help me get started with OpenWPAgent" and the `getting-started` skill takes you through it. The full guide is at https://openwpagent.com/docs/claude-connector.
+Ask Claude to "help me get started with OpenWPAgent" and the `getting-started` skill takes you through it. The OpenWPAgent website has the full guide.
 
 ## Tools
 
@@ -50,35 +48,35 @@ Changing your paired site. By default Claude asks before it runs one of these:
 - `update_product` changes name, descriptions and SEO fields, and cannot change price, SKU, stock or status
 - `update_product_stock`
 
-Your OpenWPAgent account (sites, agents, runs, approvals, credits) has nine more tools, described in the documentation.
+Your OpenWPAgent account (sites, agents, runs, approvals, credits) has nine more tools, described in the OpenWPAgent guide.
 
 ## What it does not do
 
-It does not generate images, video or audio, and it does not upload media. It cannot take payments, change prices, place orders, or change your plan or billing. It cannot delete content. Scheduled agents and media generation stay in the OpenWPAgent dashboard.
+It does not generate images, video or audio, and it does not add media files. It cannot take payments, change prices, place orders, or change your plan or billing. It cannot delete content. Scheduled agents and media generation stay in the OpenWPAgent dashboard.
 
 A page or product that contains embedded code, such as a script, an iframe or a form, cannot be edited from Claude, because WordPress would strip that code on save. Edit those in WordPress.
 
 ## Example prompts
 
-- "Audit example.com with OpenWPAgent. It is my site. What should I fix first?"
+- "Audit my store with OpenWPAgent. It is my site. What should I fix first?"
 - "Plan a blog post about choosing a standing desk, using what is already on my site."
 - "Write that post and save it as a draft."
 - "Rewrite the descriptions of my five most recently changed products and show me before and after."
 
-## Privacy
+## Your data
 
-The full policy is at https://openwpagent.com/privacy.
+The full policy is on the OpenWPAgent website.
 
 This plugin contains no code that runs on your computer. It holds text instructions for Claude and the address of the OpenWPAgent connector. It collects nothing itself.
 
-When Claude calls a tool, the connector receives that tool's inputs: a site address for an audit, or the content of a draft or an edit for your own site. For signed-in tools it also receives the connection's access token. It does not receive the rest of your conversation, your Claude account details, or your files.
+When Claude calls a tool, the connector receives that tool's inputs: a site address for an audit, or the content of a draft or an edit for your own site. For signed-in tools it also receives proof that you signed in. It does not receive the rest of your conversation, your Claude account details, or your files.
 
 Audits read public pages and store neither the pages nor the result. To limit abuse we keep short-lived request counters, which hold a number and a time and nothing from the page. Reads of your paired site pass through to Claude and are not stored. Every change made to your site is recorded in your organization's audit log with the tool, the item changed, the outcome and the app that made it. The text of your content is not written to that log. The WordPress plugin keeps its own action log on your site, which records the length of each field but not its content.
 
-OpenWPAgent never asks for your WordPress password, an application password, an API key or payment details through Claude. You can remove a connection at any time at https://app.openwpagent.com/account/connected-apps, and it stops working at once.
+OpenWPAgent never asks for your WordPress password, an application password, an API key or payment details through Claude. You can remove a connection at any time from the Connected apps page of your OpenWPAgent account, and it stops working at once.
 
-Sub-processors are listed at https://openwpagent.com/sub-processors. Privacy questions go to privacy@openwpagent.com.
+Sub-processors are listed on the OpenWPAgent website, which also says how to reach us with questions about your data.
 
-## Support
+## Help
 
-Email support@openwpagent.com. We aim to reply within one business day.
+The OpenWPAgent website says how to reach us. We aim to reply within one business day.

@@ -27,7 +27,7 @@ You read the products and write the new copy. OpenWPAgent saves the versions the
 
 ## Copy rules
 
-- Keep every fact that is on the product now: materials, sizes, quantities, compatibility, what is in the box. Do not add a feature, a benefit or a claim the current listing does not support. If something important is missing, ask the user.
+- Keep every fact that is on the product now: materials, sizes, quantities, compatibility, what is in the box. Do not add a feature, a benefit or a claim the current listing does not back up. If something important is missing, ask the user.
 - No health, safety or legal claims unless they are already on the product and the user confirms them.
 - Name: what the product is, then the detail a shopper searches for (brand, size, variant). No all caps and no keyword strings.
 - Short description: two or three sentences on who it is for and what it does.

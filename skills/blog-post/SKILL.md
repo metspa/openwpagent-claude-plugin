@@ -57,7 +57,7 @@ Voice
 Format
 - HTML using only `h2`, `h3`, `p`, `ul`, `ol`, `li`, `blockquote`, `strong`, `em` and `a`.
 - No `h1` (WordPress adds the title), no wrapper `div`, no inline styles, and no scripts, iframes or forms. The site refuses content that contains them.
-- Do not put image placeholders in the HTML. List image ideas for the user in the chat instead. These tools do not create or upload images.
+- Do not put image placeholders in the HTML. List image ideas for the user in the chat instead. These tools do not create or add images.
 
 ## Saving
 
